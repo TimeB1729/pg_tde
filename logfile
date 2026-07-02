@@ -1,0 +1,79 @@
+2026-07-02 15:21:53.770 IST [19431] LOG:  starting PostgreSQL 18.4 - Percona Server for PostgreSQL 18.4.1 on aarch64-unknown-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, 64-bit
+2026-07-02 15:21:53.772 IST [19431] LOG:  listening on IPv6 address "::1", port 5432
+2026-07-02 15:21:53.773 IST [19431] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-07-02 15:21:53.780 IST [19431] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5432"
+2026-07-02 15:21:53.787 IST [19437] LOG:  database system was shut down at 2026-07-02 15:21:31 IST
+2026-07-02 15:21:53.790 IST [19431] LOG:  database system is ready to accept connections
+2026-07-02 15:22:55.985 IST [19442] FATAL:  pg_tde can only be loaded at server startup. Restart required.
+2026-07-02 15:22:55.985 IST [19442] CONTEXT:  SQL statement "CREATE FUNCTION pg_tde_add_database_key_provider(type TEXT, name TEXT, options JSON)
+	RETURNS VOID
+	LANGUAGE C
+	AS '$libdir/pg_tde'"
+	extension script file "pg_tde--1.0.sql", near line 5
+2026-07-02 15:22:55.985 IST [19442] STATEMENT:  CREATE EXTENSION pg_tde;
+2026-07-02 15:24:30.006 IST [19431] LOG:  received fast shutdown request
+2026-07-02 15:24:30.008 IST [19431] LOG:  aborting any active transactions
+2026-07-02 15:24:30.009 IST [19431] LOG:  background worker "logical replication launcher" (PID 19440) exited with exit code 1
+2026-07-02 15:24:30.009 IST [19435] LOG:  shutting down
+2026-07-02 15:24:30.010 IST [19435] LOG:  checkpoint starting: shutdown immediate
+2026-07-02 15:24:30.031 IST [19435] LOG:  checkpoint complete: wrote 58 buffers (0.4%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.007 s, sync=0.008 s, total=0.022 s; sync files=27, longest=0.001 s, average=0.001 s; distance=364 kB, estimate=364 kB; lsn=0/17B7D58, redo lsn=0/17B7D58
+2026-07-02 15:24:30.038 IST [19431] LOG:  database system is shut down
+2026-07-02 15:24:30.140 IST [19450] LOG:  starting PostgreSQL 18.4 - Percona Server for PostgreSQL 18.4.1 on aarch64-unknown-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, 64-bit
+2026-07-02 15:24:30.141 IST [19450] LOG:  listening on IPv6 address "::1", port 5432
+2026-07-02 15:24:30.141 IST [19450] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-07-02 15:24:30.146 IST [19450] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5432"
+2026-07-02 15:24:30.153 IST [19456] LOG:  database system was shut down at 2026-07-02 15:24:30 IST
+2026-07-02 15:24:30.157 IST [19450] LOG:  database system is ready to accept connections
+2026-07-02 15:29:30.262 IST [19454] LOG:  checkpoint starting: time
+2026-07-02 15:29:33.423 IST [19454] LOG:  checkpoint complete: wrote 30 buffers (0.2%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=3.135 s, sync=0.007 s, total=3.167 s; sync files=7, longest=0.004 s, average=0.001 s; distance=194 kB, estimate=194 kB; lsn=0/17E86C0, redo lsn=0/17E8668
+2026-07-02 15:30:44.042 IST [19450] LOG:  received fast shutdown request
+2026-07-02 15:30:44.044 IST [19450] LOG:  aborting any active transactions
+2026-07-02 15:30:44.046 IST [19450] LOG:  background worker "logical replication launcher" (PID 19459) exited with exit code 1
+2026-07-02 15:30:44.046 IST [19454] LOG:  shutting down
+2026-07-02 15:30:44.047 IST [19454] LOG:  checkpoint starting: shutdown immediate
+2026-07-02 15:30:44.055 IST [19454] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.009 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=174 kB; lsn=0/17E8770, redo lsn=0/17E8770
+2026-07-02 15:30:44.067 IST [19450] LOG:  database system is shut down
+2026-07-02 15:30:44.191 IST [19478] LOG:  [TEMP] InstallSecureFileKeyring() called - Registering provider
+2026-07-02 15:30:44.192 IST [19478] LOG:  registered custom resource manager "pg_tde" with ID 140
+2026-07-02 15:30:44.192 IST [19478] LOG:  tde_shmem_request: requested 5039656 bytes
+2026-07-02 15:30:44.199 IST [19478] LOG:  creating DSA area of size 262144
+2026-07-02 15:30:44.200 IST [19478] LOG:  starting PostgreSQL 18.4 - Percona Server for PostgreSQL 18.4.1 on aarch64-unknown-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, 64-bit
+2026-07-02 15:30:44.201 IST [19478] LOG:  listening on IPv6 address "::1", port 5432
+2026-07-02 15:30:44.201 IST [19478] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-07-02 15:30:44.208 IST [19478] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5432"
+2026-07-02 15:30:44.215 IST [19484] LOG:  database system was shut down at 2026-07-02 15:30:44 IST
+2026-07-02 15:30:44.220 IST [19478] LOG:  database system is ready to accept connections
+2026-07-02 15:32:15.886 IST [19489] ERROR:  syntax error at or near "tail" at character 1
+2026-07-02 15:32:15.886 IST [19489] STATEMENT:  tail -100 logfile
+	SELECT proname
+	FROM pg_proc
+	WHERE proname LIKE '%key_provider%';
+2026-07-02 15:35:44.297 IST [19482] LOG:  checkpoint starting: time
+2026-07-02 15:35:51.549 IST [19482] LOG:  checkpoint complete: wrote 69 buffers (0.4%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=7.216 s, sync=0.024 s, total=7.253 s; sync files=27, longest=0.005 s, average=0.001 s; distance=406 kB, estimate=406 kB; lsn=0/184E110, redo lsn=0/184E080
+2026-07-02 15:45:36.245 IST [19529] LOG:  [TEMP] SecureFile VALIDATE handler invoked
+2026-07-02 15:45:36.245 IST [19529] STATEMENT:  SELECT pg_tde_add_database_key_provider(
+	    'secure-file',
+	    'test_provider',
+	    '{}'::json
+	);
+2026-07-02 15:45:44.752 IST [19482] LOG:  checkpoint starting: time
+2026-07-02 15:45:44.772 IST [19482] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.004 s, sync=0.001 s, total=0.021 s; sync files=0, longest=0.000 s, average=0.000 s; distance=1 kB, estimate=365 kB; lsn=0/184E708, redo lsn=0/184E6B0
+2026-07-02 15:47:25.980 IST [19536] LOG:  [TEMP] SecureFile GET handler invoked for key "test_key"
+2026-07-02 15:47:25.980 IST [19536] STATEMENT:  SELECT pg_tde_create_key_using_database_key_provider(
+	    'test_key',
+	    'test_provider'
+	);
+2026-07-02 15:47:25.981 IST [19536] WARNING:  length "32" of key "test_key" does not match the length "16" of the current cipher setting
+2026-07-02 15:47:25.981 IST [19536] HINT:  Create a new principal key and set it instead of the current one.
+2026-07-02 15:47:25.982 IST [19536] ERROR:  cannot create key "test_key" because it already exists
+2026-07-02 15:47:25.982 IST [19536] STATEMENT:  SELECT pg_tde_create_key_using_database_key_provider(
+	    'test_key',
+	    'test_provider'
+	);
+2026-07-02 15:51:18.641 IST [19478] LOG:  received fast shutdown request
+2026-07-02 15:51:18.643 IST [19478] LOG:  aborting any active transactions
+2026-07-02 15:51:18.647 IST [19478] LOG:  background worker "logical replication launcher" (PID 19487) exited with exit code 1
+2026-07-02 15:51:18.650 IST [19482] LOG:  shutting down
+2026-07-02 15:51:18.651 IST [19482] LOG:  checkpoint starting: shutdown immediate
+2026-07-02 15:51:18.661 IST [19482] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.012 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=329 kB; lsn=0/184E7B8, redo lsn=0/184E7B8
+2026-07-02 15:51:18.676 IST [19478] LOG:  database system is shut down
